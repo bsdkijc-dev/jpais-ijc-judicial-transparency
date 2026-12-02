@@ -1,0 +1,6 @@
+dashboard:
+  host: "127.0.0.1"
+  port: 8501
+  show_only_approved_public: true
+  clearly_label_synthetic_records: true
+  allow_unauthenticated_admin_actions: false

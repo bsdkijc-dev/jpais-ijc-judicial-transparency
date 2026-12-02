@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CorrectionReport",
+  "type": "object",
+  "required": [
+    "feedback_id",
+    "publication_id",
+    "issue_category",
+    "description",
+    "submission_date",
+    "review_status"
+  ],
+  "properties": {
+    "feedback_id": {"type": "string", "minLength": 3},
+    "publication_id": {"type": "string", "minLength": 3},
+    "issue_category": {
+      "type": "string",
+      "enum": [
+        "incorrect_metadata",
+        "broken_source_link",
+        "incorrect_taxonomy",
+        "annotation_error",
+        "misleading_summary",
+        "privacy_concern",
+        "duplicate_record",
+        "outdated_information",
+        "incorrect_methodology"
+      ]
+    },
+    "description": {"type": "string", "minLength": 5},
+    "source_reference": {"type": ["string", "null"]},
+    "submission_date": {"type": "string"},
+    "review_status": {
+      "type": "string",
+      "enum": [
+        "RECEIVED",
+        "UNDER_REVIEW",
+        "NEEDS_MORE_INFORMATION",
+        "VALIDATED",
+        "CORRECTION_REQUIRED",
+        "CORRECTED",
+        "NOT_SUBSTANTIATED",
+        "CLOSED"
+      ]
+    },
+    "action_taken": {"type": ["string", "null"]},
+    "resolution_date": {"type": ["string", "null"]},
+    "version_affected": {"type": ["string", "null"]}
+  },
+  "additionalProperties": false
+}

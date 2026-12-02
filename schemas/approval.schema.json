@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HumanApproval",
+  "type": "object",
+  "required": [
+    "approval_id",
+    "publication_id",
+    "reviewer_role_id",
+    "decision",
+    "approval_date",
+    "release_version",
+    "checklist_passed"
+  ],
+  "properties": {
+    "approval_id": {"type": "string", "minLength": 3},
+    "publication_id": {"type": "string", "minLength": 3},
+    "reviewer_role_id": {"type": "string", "minLength": 3},
+    "decision": {"type": "string", "enum": ["APPROVED", "REJECTED", "NEEDS_CORRECTION"]},
+    "approval_date": {"type": "string"},
+    "release_version": {"type": "string"},
+    "checklist_passed": {"type": "boolean"},
+    "notes": {"type": "string"}
+  },
+  "additionalProperties": false
+}

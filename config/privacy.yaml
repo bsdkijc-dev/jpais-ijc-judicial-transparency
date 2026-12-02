@@ -1,0 +1,28 @@
+privacy:
+  preliminary_control_notice: "Automated privacy screening is preliminary and does not replace human review."
+  block_on_pii_match: true
+  block_on_minor_protection_flag: true
+  block_on_restricted_field: true
+  block_on_neutrality_violation: true
+  restricted_field_names:
+    - "reviewer_email"
+    - "reviewer_phone"
+    - "private_notes"
+    - "internal_annotation_notes"
+    - "security_credential"
+    - "api_key"
+    - "password"
+    - "nik"
+    - "home_address"
+  minor_protection_keywords:
+    - "anak berhadapan dengan hukum"
+    - "identitas anak"
+    - "korban anak"
+    - "perkara anak"
+    - "juvenile identity"
+  neutrality_prohibited_phrases:
+    - "judge ranking"
+    - "peringkat hakim"
+    - "court league table"
+    - "korupsi hakim berdasarkan statistik"
+    - "binding precedent from citation count"

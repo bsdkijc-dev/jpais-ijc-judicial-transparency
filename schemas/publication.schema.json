@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PublicationRecord",
+  "type": "object",
+  "required": [
+    "publication_id",
+    "title",
+    "description",
+    "information_category",
+    "source_references",
+    "responsible_project_component",
+    "data_classification",
+    "verification_status",
+    "publication_status",
+    "publication_version",
+    "methodology_reference",
+    "privacy_assessment",
+    "correction_contact_or_process",
+    "release_format"
+  ],
+  "properties": {
+    "publication_id": {"type": "string", "minLength": 3},
+    "title": {"type": "string", "minLength": 3},
+    "description": {"type": "string", "minLength": 10},
+    "information_category": {"type": "string"},
+    "source_references": {"type": "array", "items": {"type": "string"}, "minItems": 1},
+    "responsible_project_component": {"type": "string"},
+    "data_classification": {
+      "type": "string",
+      "enum": ["PUBLIC_APPROVED", "PUBLIC_SYNTHETIC", "INTERNAL_RESEARCH", "RESTRICTED"]
+    },
+    "verification_status": {
+      "type": "string",
+      "enum": ["UNVERIFIED", "SYNTHETIC", "AI_SUGGESTED", "HUMAN_VERIFIED", "SOURCE_VERIFIED"]
+    },
+    "publication_status": {
+      "type": "string",
+      "enum": [
+        "DRAFT",
+        "SOURCE_VALIDATION",
+        "DATA_QUALITY_REVIEW",
+        "PRIVACY_REVIEW",
+        "LEGAL_AND_CONTEXT_REVIEW",
+        "HUMAN_APPROVAL",
+        "APPROVED_FOR_PUBLICATION",
+        "PUBLISHED",
+        "PERIODIC_REVIEW",
+        "NEEDS_CORRECTION",
+        "REJECTED",
+        "SUSPENDED",
+        "SUPERSEDED",
+        "WITHDRAWN"
+      ]
+    },
+    "publication_version": {"type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"},
+    "publication_date": {"type": ["string", "null"]},
+    "last_reviewed": {"type": ["string", "null"]},
+    "methodology_reference": {"type": "string"},
+    "privacy_assessment": {"type": "string"},
+    "human_approval_reference": {"type": ["string", "null"]},
+    "correction_contact_or_process": {"type": "string"},
+    "release_format": {"type": "array", "items": {"type": "string"}, "minItems": 1}
+  },
+  "additionalProperties": false
+}

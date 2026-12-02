@@ -1,0 +1,18 @@
+project:
+  name: "JPAIS-IJC Judicial Transparency"
+  version: "0.1.0"
+  primary_language: "id"
+  secondary_language: "en"
+  institutional_disclaimer: >
+    JPAIS-IJC adalah infrastruktur riset dan transparansi teknis independen.
+    Sistem ini bukan juru bicara resmi Mahkamah Agung RI atau lembaga peradilan mana pun.
+
+database:
+  path: "database/transparency.db"
+  journal_mode: "WAL"
+  foreign_keys: true
+
+local_only:
+  require_local_execution: true
+  allow_external_auto_publish: false
+  allow_paid_apis: false

@@ -1,0 +1,13 @@
+lifecycle:
+  initial_status: "DRAFT"
+  require_human_approval_for_publish: true
+  require_privacy_review_for_publish: true
+  require_source_hash: true
+  allowed_public_statuses:
+    - "APPROVED_FOR_PUBLICATION"
+    - "PUBLISHED"
+    - "PERIODIC_REVIEW"
+  blocked_classifications:
+    - "RESTRICTED"
+    - "INTERNAL_RESEARCH"
+  default_licence_when_unverified: "UNSPECIFIED_PENDING_VERIFICATION"

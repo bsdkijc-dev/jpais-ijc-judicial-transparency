@@ -1,0 +1,12 @@
+pydantic>=1.10,<3.0
+PyYAML>=6.0
+pandas>=2.0
+duckdb>=0.9
+Jinja2>=3.1
+Markdown>=3.4
+jsonschema>=4.17
+reportlab>=4.0
+click>=8.1
+streamlit>=1.28
+rdflib>=7.0
+pytest>=7.4
